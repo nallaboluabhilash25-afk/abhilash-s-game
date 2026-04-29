@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-green: #39ff14;
+  --color-neon-pink: #ff00ff;
+  --color-neon-blue: #00ffff;
+  --color-bg-black: #050505;
+  --color-surface: #121212;
+  --color-text-dim: #888;
+  --font-mono: 'Courier New', Courier, monospace;
+}
